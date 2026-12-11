@@ -24,7 +24,7 @@ Unit names aren't case-sensitive, so `mpa` works for `MPa`.
 You need Python 3. No other packages are required.
 
 ```
-python converter.py
+python conversion.py
 ```
 
 Type `q` at the category prompt to quit. If you've made any conversions, you can then save your history to `notes.txt` or view it in the terminal.
